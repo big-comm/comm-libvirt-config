@@ -3,7 +3,7 @@
 
 pkgname=comm-libvirt-config
 pkgdesc="Complete libvirt and qemu configuration."
-depends=('qemu-full' 'virt-manager' 'virt-viewer' 'dnsmasq' 'vde2' 'bridge-utils' 'openbsd-netcat')
+depends=('qemu-full' 'virt-manager' 'virt-viewer' 'dnsmasq' 'vde2' 'bridge-utils' 'swtpm' 'openbsd-netcat')
 conflicts=("$pkgname-git")
 pkgver=$(date +%y.%m.%d)
 pkgrel=$(date +%H%M)
